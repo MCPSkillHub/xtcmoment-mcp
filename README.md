@@ -6,7 +6,7 @@
 
 ## English
 
-An MCP (Model Context Protocol) server for querying and retrieving moments (朋友圈动态) from xtc smartwatch devices via ADB.
+An MCP (Model Context Protocol) server for querying and retrieving moments (好友圈动态) from xtc smartwatch devices via ADB.
 
 ### Features
 
@@ -58,7 +58,7 @@ The server interacts with the device via ADB. Ensure:
 
 ## Chinese
 
-一个基于 MCP（模型上下文协议）的服务器，通过 ADB 从 xtc 智能手表设备实时拉取和查询朋友圈动态数据。
+一个基于 MCP（模型上下文协议）的服务器，通过 ADB 从 xtc 智能手表设备实时拉取和查询好友圈动态数据。
 
 ### 功能
 
@@ -72,7 +72,7 @@ The server interacts with the device via ADB. Ensure:
 
 | 工具 | 说明 |
 |------|------|
-| `fetch_moment_by_timescope` | 按时间范围查询朋友圈动态（Unix 毫秒时间戳） |
+| `fetch_moment_by_timescope` | 按时间范围查询好友圈动态（Unix 毫秒时间戳） |
 | `fetch_latest_moment` | 获取最新的 50 条动态 |
 | `force_refresh_moments` | 强制刷新设备上的好友圈数据 |
 | `get_images_by_moment_id` | 根据动态 ID 获取图片列表 |
@@ -82,7 +82,7 @@ The server interacts with the device via ADB. Ensure:
 ### 环境要求
 
 - Python 3.10+
-- 已安装 xtc 朋友圈应用的 Android 设备，通过 ADB 连接（需要 root/su 权限）
+- 已安装 xtc 好友圈应用的 Android 设备，通过 ADB 连接（需要 root/su 权限）
 - ffmpeg（用于视频帧提取）
 
 ### 安装
